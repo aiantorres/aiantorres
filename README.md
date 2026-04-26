@@ -1,11 +1,7 @@
 ### Hi, I'am Aian
 
-Here are some ideas to get you started:
+Repository actualizado con un nuevo proyecto base llamado **Medilink** para automatizar tareas y consultas vía API.
 
-- 🔭 I’m currently working on GIS Data Analyst
-- 🌱 I’m currently learning Data Science
-- 👯 I’m looking to collaborate on GIS 
-- 🤔 I’m looking for help with Machine Learning and IA
-- 💬 Ask me about GIS, remote sensing 
-- 😄 Pronouns: he/him
+## Proyecto incluido
 
+- `medilink/`: plantilla Python para ejecutar scripts, usar una CLI y centralizar integraciones API.
